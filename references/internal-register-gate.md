@@ -32,6 +32,7 @@ instead of next to the reader — and they need different repairs.
 | operational log | `operational_log_prose`, `verification_log_prose` | files, runs, checks, tallies | `đã kiểm tra`, `checksum khớp`, `0 lỗi`, `đã biên dịch lại` |
 | internal artifact | `internal_artifact_reference` | a path on the author's machine, a working filename, a ticket, a commit hash, a sheet column | `/Users/…`, `main.tex`, `v9_final`, `commit b4f0a2d`, `#123` |
 | repository artifact | `repo_artifact_reference` | a script or data filename inside the project repository | `scripts/anchored_judge.py`, `all_judged_post_repair_v3.jsonl` |
+| pipeline schema leak | `pipeline_schema_leak` | internal dataset filter strings, raw column counts, regex-tier rules, or code abbreviations (`min`/`max`) leaking into prose or tables | `"subset_slug_filter"`, `21 trường dữ liệu`, `sáu dải ưu tiên... trừ ngoại lệ`, `min 8, max 56` |
 | production residue | `assistant_residue`, `placeholder_residue`, `revision_response_leak` | the conversation or the revision that produced the text | `theo yêu cầu của anh`, `TODO`, `như phản biện đã chỉ ra` |
 | companion cross-reference | `companion_cross_reference` | the numbering of a DIFFERENT document: the parent paper a reusable artifact was written next to | `(Bảng 1)`, `mục 3.2.1`, `mỗi khối tương ứng một bảng của bài báo`, `(Table 1)`, `Section 3.2.1` |
 

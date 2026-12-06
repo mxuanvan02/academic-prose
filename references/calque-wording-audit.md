@@ -118,3 +118,21 @@ reading the numbers back.
 Replacing `cổng` (*gate*) produced `chốt kiểm`, `chốt kiểm soát`, and `chốt kiểm căn cứ`
 in three places — still awkward, now also inconsistent. Pick one replacement, apply it
 to every occurrence, then grep for the stem to confirm exactly one variant survives.
+
+## Additional Vietnamese measurement and pedagogy calque traps
+
+| Source English concept | Calque / clipped rendering | Idiomatic Vietnamese academic wording |
+|---|---|---|
+| `conjunctive non-compensatory rule` | `quy tắc liên kết không bù trừ` | `quy tắc điều kiện đồng thời, không bù trừ` |
+| `scaffolding` (bare noun) | `làm dàn giáo` | `khung hướng dẫn thực hành` or `cơ chế hỗ trợ giảm dần (scaffolding)` |
+| `answer key` | `khóa đáp án` (`khóa đáp án đúng` is redundant) | `đáp án chuẩn` / `đáp án đúng` |
+| `practice materials` | `vật liệu luyện tập / thực hành` | `tài liệu luyện tập` / `học liệu thực hành` |
+| `placeholder` | `dấu thế chỗ` | `ký hiệu chỗ trống chưa điền (placeholder)` |
+| `assessment intent` | `ý định đánh giá` | `mục tiêu đánh giá` |
+| `actually measured level` | `mức nhận thức thực đo` (clipped Hán-Việt) | `mức nhận thức đo thực tế` |
+| `Differential Item Functioning (DIF)` | `lệch nhóm ngoài năng lực` | `thiên lệch giữa các nhóm người học không do năng lực` |
+
+## Bilingual attribution parity and neutral interdisciplinary scope
+
+1. **Audit both abstracts for attribution drift.** A hedged Vietnamese abstract (*synthetic records lack governing citations*) can coexist with an unhedged English abstract claiming human competence failure (*"item writers cannot yet build records..."*). Always check that causal subject and scope match between language blocks.
+2. **State cross-discipline borrowing in Methods as procedural scope, not in Literature Review as ontological equivalence.** When a professional-education study (e.g., law) cites measurement literature from another high-stakes field (e.g., medical education), placing an equivalence assertion in the Literature Review invites discipline-based rebuttal. Keep the Literature Review focused on the four theoretical strands and add one neutral sentence under literature-selection criteria in Methods specifying that mature measurement procedures from sibling professional fields are included for procedural reference.
