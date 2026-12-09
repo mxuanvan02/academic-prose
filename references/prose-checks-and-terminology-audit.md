@@ -78,3 +78,37 @@ revised taxonomy term), `bản phát hành cuối cùng / bản phát hành cu�
 connotation → rà soát), `tỷ lệ / tỉ lệ`, `tự động / tư động`, `đọan / đoạn`,
 truy hồi / truy hôi. Always re-measure after each pass — an edit can introduce
 a NEW minority form while fixing an old one.
+
+## Two-tier prose verification gate (regex hard-checks vs. semantic omission pass)
+
+A clean automated regex/blocklist scan (`0 hits`) **never** proves that Vietnamese
+academic prose is ready for submission. Regex catches *commission* defects
+(known calques, stray slashes, unexpanded abbreviations, unwanted English
+insertions) but is structurally blind to *omission* and *register* defects that
+appear whenever a long draft is compressed to meet a page cap.
+
+Run prose verification in two distinct tiers after every substantive edit or
+compression round:
+
+1. **Tier 1 — Deterministic scan (machine):** check banned calques, stray
+   slashes in prose, undefined/clipped abbreviations, terminology variant pairs,
+   and cross-zone number formats on the built PDF text layer.
+2. **Tier 2 — Sentence-level semantic omission & register pass (human/editor
+   read):** read every prose paragraph, table cell, box, and figure caption for
+   four regex-blind failure modes:
+   - **Clipped verb objects (missing complement):** a transitive verb whose
+     object was dropped during compression (`trước khi dùng` → `trước khi đưa
+     vào đề thi`; `vẫn áp dụng` → `vẫn áp dụng tiêu chí này`; `chưa đủ kiểm
+     chứng độc lập` → `chưa đủ thông tin kiểm chứng độc lập`).
+   - **Truncated compound nouns (family drift):** replacing one collocation
+     (`từng nhiễu` → `từng phương án nhiễu`) while sibling occurrences survive
+     elsewhere (`nhiễu A/B/C` → `phương án nhiễu A/B/C`; `soạn câu` → `soạn
+     câu hỏi`). Always expand the check to the head noun across the full text.
+   - **Colloquial or cross-domain register drift:** conversational verbs
+     (`chỉ chép`, `việc phải làm`, `dựng hồ sơ`, `khung đòi`) or software/QA
+     jargon (`kiểm thử`, `placeholder`) leaking into education, law, or social
+     science prose (`chỉ sao chép`, `hành động xử lý`, `lập hồ sơ`, `khung yêu
+     cầu`, `thử nghiệm`).
+   - **Telegraphic compression syntax:** staccato labels (`Giới hạn: ...`) or
+     dropped prepositions (`khả năng áp dụng tình huống` → `khả năng áp dụng
+     vào tình huống`) left behind by page-budget trimming.
